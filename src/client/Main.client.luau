@@ -1,0 +1,1 @@
+-- Client bootstrap (movement, coins, etc. load as sibling *.client.luau scripts).
